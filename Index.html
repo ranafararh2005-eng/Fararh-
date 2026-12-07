@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARARH ACCESSORIES | Official Store</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Cinzel for Luxury Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandCream: '#FAF4E8',
+                        brandCreamDark: '#F0E5D1',
+                        brandBrown: '#5A2D12',
+                        brandBrownLight: '#7D421E',
+                        brandBrownDark: '#3D1D0A',
+                        brandGold: '#B8860B',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        cinzel: ['Cinzel', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF4E8;
+            color: #5A2D12;
+            overflow-x: hidden;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF4E8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #5A2D12;
+            border-radius: 10px;
+        }
+        .logo-shadow {
+            box-shadow: 0 10px 25px -5px rgba(90, 45, 18, 0.25);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-brandBrown selection:text-brandCream">
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="sticky top-0 z-40 bg-brandCream/95 backdrop-blur-md border-b border-brandBrown/15 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+            
+            <!-- Brand Logo & Name -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="scrollToTop()">
+                <!-- Custom SVG Recreation of FARARH ACCESSORIES Logo -->
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-brandCream border-2 border-brandBrown flex items-center justify-center logo-shadow shrink-0 p-1">
+                    <svg viewBox="0 0 200 200" class="w-full h-full">
+                        <circle cx="100" cy="100" r="95" fill="#FAF4E8" stroke="#5A2D12" stroke-width="3"/>
+                        <text x="80" y="102" font-family="Cinzel, serif" font-size="88" font-weight="700" fill="#5A2D12">F</text>
+                        <path d="M 60 88 C 50 75, 135 50, 142 75 C 145 83, 135 88, 128 86" fill="none" stroke="#5A2D12" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M 130 78 Q 130 92 144 92 Q 130 92 130 106 Q 130 92 116 92 Q 130 92 130 78 Z" fill="#5A2D12"/>
+                        <text x="100" y="132" text-anchor="middle" font-family="Cinzel, serif" font-size="25" font-weight="700" letter-spacing="3" fill="#5A2D12">FARARH</text>
+                        <line x1="34" y1="147" x2="56" y2="147" stroke="#5A2D12" stroke-width="1.5"/>
+                        <text x="100" y="151" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#5A2D12">ACCESSORIES</text>
+                        <line x1="144" y1="147" x2="166" y2="147" stroke="#5A2D12" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 id="ui-header-title" class="font-cinzel text-lg sm:text-2xl font-bold tracking-wider text-brandBrown leading-tight">FARARH</h1>
+                    <p id="ui-header-subtitle" class="text-[11px] sm:text-xs font-semibold tracking-widest text-brandBrownLight uppercase">Accessories Store</p>
+                </div>
+            </div>
+
+            <!-- Cart Button -->
+            <button onclick="openCartModal()" class="relative bg-brandBrown hover:bg-brandBrownLight text-brandCream px-4 py-2.5 sm:px-5 sm:py-3 rounded-2xl flex items-center gap-2.5 transition-all duration-300 shadow-md active:scale-95">
+                <i class="fa-solid fa-bag-shopping text-lg"></i>
+                <span class="font-bold text-sm sm:text-base hidden sm:inline">Shopping Bag</span>
+                <span id="cart-badge" class="bg-brandCream text-brandBrown font-extrabold text-xs w-6 h-6 rounded-full flex items-center justify-center shadow">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="relative bg-gradient-to-b from-brandCreamDark/70 to-brandCream py-10 sm:py-16 px-4 border-b border-brandBrown/10">
+        <div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+            <!-- Large Center Emblem -->
+            <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-full bg-brandCream border-[3px] border-brandBrown p-1.5 mb-6 logo-shadow">
+                <svg viewBox="0 0 200 200" class="w-full h-full">
+                    <circle cx="100" cy="100" r="95" fill="#FAF4E8" stroke="#5A2D12" stroke-width="2.5"/>
+                    <text x="78" y="102" font-family="Cinzel, serif" font-size="90" font-weight="700" fill="#5A2D12">F</text>
+                    <path d="M 58 88 C 48 74, 136 48, 143 75 C 146 83, 136 88, 128 86" fill="none" stroke="#5A2D12" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M 130 78 Q 130 92 144 92 Q 130 92 130 106 Q 130 92 116 92 Q 130 92 130 78 Z" fill="#5A2D12"/>
+                    <text x="100" y="133" text-anchor="middle" font-family="Cinzel, serif" font-size="25" font-weight="700" letter-spacing="3.5" fill="#5A2D12">FARARH</text>
+                    <line x1="32" y1="148" x2="54" y2="148" stroke="#5A2D12" stroke-width="1.5"/>
+                    <text x="100" y="152" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.5" fill="#5A2D12">ACCESSORIES</text>
+                    <line x1="146" y1="148" x2="168" y2="148" stroke="#5A2D12" stroke-width="1.5"/>
+                </svg>
+            </div>
+            <h2 id="ui-hero-title" class="text-2xl sm:text-4xl font-extrabold text-brandBrown mb-3">Timeless Elegance Crafted For You</h2>
+            <p id="ui-hero-desc" class="text-brandBrownLight text-sm sm:text-lg max-w-xl leading-relaxed">
+                Discover a curated collection of modern accessories, dainty necklaces, statement rings, and bracelets designed to elevate your everyday style.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS SECTION ==================== -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <!-- Category Filter & Title -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <div>
+                <h3 class="text-2xl font-extrabold text-brandBrown flex items-center gap-2">
+                    <i class="fa-solid fa-sparkles text-brandBrownLight"></i>
+                    <span id="ui-section-title">Featured Collection</span>
+                </h3>
+                <p id="ui-section-subtitle" class="text-xs sm:text-sm text-brandBrownLight mt-1">Select your favorite piece and adjust quantity before adding to bag</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div id="category-filters" class="flex flex-wrap gap-2">
+                <!-- Rendered via JS -->
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Products injected dynamically via JS -->
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER (WITH SECRET TRIGGER) ==================== -->
+    <footer class="bg-brandBrown text-brandCream py-8 px-4 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-cinzel text-lg font-bold tracking-wider">FARARH ACCESSORIES</p>
+                <p class="text-xs text-brandCream/80 mt-1">&copy; <span id="year"></span> All Rights Reserved.</p>
+            </div>
+            
+            <!-- SECRET ADMIN TRIGGER: The small sparkle star icon in the footer -->
+            <div class="flex items-center gap-2 text-xs text-brandCream/70">
+                <span id="ui-footer-tagline">Crafted with love & elegance</span>
+                <button id="secret-admin-btn" onclick="openPasswordModal()" title="Store Management" class="p-2 rounded-full hover:bg-brandCream/10 transition text-brandCream/80 hover:text-brandCream cursor-pointer">
+                    <i class="fa-solid fa-star-of-life text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL 1: POST-ADD TO CART CHOICE ==================== -->
+    <div id="choice-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-brandCream border-2 border-brandBrown rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl transform transition-all">
+            <div class="w-16 h-16 bg-green-100 text-green-800 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl border border-green-300">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-brandBrown mb-2">Added to Your Bag!</h3>
+            <p id="added-item-summary" class="text-sm text-brandBrownLight mb-6 font-semibold"></p>
+            
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button onclick="closeChoiceModal()" class="flex-1 py-3 px-4 rounded-2xl border-2 border-brandBrown text-brandBrown font-bold hover:bg-brandBrown/10 transition text-sm">
+                    <i class="fa-solid fa-arrow-left mr-1"></i>
+                    Continue Shopping
+                </button>
+                <button onclick="goToCartFromChoice()" class="flex-1 py-3 px-4 rounded-2xl bg-brandBrown text-brandCream font-bold hover:bg-brandBrownLight transition shadow-md text-sm">
+                    Go to Cart & Pay
+                    <i class="fa-solid fa-bag-shopping ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: CART & CHECKOUT ==================== -->
+    <div id="cart-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex justify-end">
+        <div class="bg-brandCream w-full max-w-xl h-full flex flex-col shadow-2xl border-l-2 border-brandBrown overflow-hidden">
+            
+            <!-- Modal Header -->
+            <div class="bg-brandBrown text-brandCream px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-xl"></i>
+                    <h3 class="text-lg sm:text-xl font-bold">Shopping Bag & Checkout</h3>
+                </div>
+                <button onclick="closeCartModal()" class="w-9 h-9 rounded-full bg-brandCream/15 hover:bg-brandCream/25 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Scrollable Content -->
+            <div class="flex-grow overflow-y-auto p-5 sm:p-6 space-y-6">
+                
+                <!-- Cart Items List -->
+                <div>
+                    <h4 class="font-bold text-brandBrown mb-3 flex items-center justify-between border-b border-brandBrown/15 pb-2">
+                        <span>Selected Items</span>
+                        <span id="cart-items-count-label" class="text-xs bg-brandBrown/10 px-2.5 py-1 rounded-full">0 items</span>
+                    </h4>
+                    <div id="cart-items-container" class="space-y-3">
+                        <!-- Rendered via JS -->
+                    </div>
+                </div>
+
+                <!-- Checkout Form (Only visible if cart is not empty) -->
+                <form id="checkout-form" onsubmit="submitOrder(event)" class="space-y-5 hidden border-t-2 border-dashed border-brandBrown/20 pt-5">
+                    <h4 class="font-extrabold text-lg text-brandBrown flex items-center gap-2">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Shipping & Payment Details</span>
+                    </h4>
+
+                    <!-- Customer Name -->
+                    <div>
+                        <label class="block text-sm font-bold mb-1.5">Full Name <span class="text-red-600">*</span></label>
+                        <input type="text" id="cust-name" required placeholder="Enter your full name..." class="w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/25 focus:border-brandBrown focus:outline-none text-sm">
+                    </div>
+
+                    <!-- Customer Phone -->
+                    <div>
+                        <label class="block text-sm font-bold mb-1.5">Phone Number (WhatsApp) <span class="text-red-600">*</span></label>
+                        <input type="tel" id="cust-phone" required placeholder="01xxxxxxxxx" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/25 focus:border-brandBrown focus:outline-none text-sm">
+                    </div>
+
+                    <!-- Governorate Selection (Dynamic Shipping Cost) -->
+                    <div>
+                        <label class="block text-sm font-bold mb-1.5">Select Governorate (Shipping Fee) <span class="text-red-600">*</span></label>
+                        <select id="cust-gov" required onchange="updateCartTotals()" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/25 focus:border-brandBrown focus:outline-none text-sm font-semibold">
+                            <!-- Options rendered via JS -->
+                        </select>
+                    </div>
+
+                    <!-- Detailed Address -->
+                    <div>
+                        <label class="block text-sm font-bold mb-1.5">Detailed Delivery Address <span class="text-red-600">*</span></label>
+                        <textarea id="cust-address" required rows="2" placeholder="City / District / Street / Building No. or Landmark..." class="w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/25 focus:border-brandBrown focus:outline-none text-sm"></textarea>
+                    </div>
+
+                    <!-- DYNAMIC CUSTOM CHECKOUT FIELDS (Added by Admin) -->
+                    <div id="dynamic-checkout-fields" class="space-y-4">
+                        <!-- Rendered via JS -->
+                    </div>
+
+                    <!-- Payment Method Selection -->
+                    <div class="bg-brandCreamDark/60 p-4 rounded-2xl border border-brandBrown/20 space-y-4">
+                        <label class="block text-sm font-extrabold text-brandBrown">Choose Payment Method <span class="text-red-600">*</span></label>
+                        
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- InstaPay Radio -->
+                            <label class="cursor-pointer">
+                                <input type="radio" name="paymentMethod" value="InstaPay" class="peer hidden" onchange="handlePaymentMethodChange(this.value)" required>
+                                <div class="p-3 rounded-2xl bg-white border-2 border-brandBrown/20 peer-checked:border-brandBrown peer-checked:bg-brandBrown peer-checked:text-brandCream text-center transition font-bold text-sm flex flex-col items-center gap-1">
+                                    <i class="fa-solid fa-building-columns text-lg"></i>
+                                    <span>InstaPay</span>
+                                </div>
+                            </label>
+
+                            <!-- Vodafone Cash Radio -->
+                            <label class="cursor-pointer">
+                                <input type="radio" name="paymentMethod" value="Vodafone Cash" class="peer hidden" onchange="handlePaymentMethodChange(this.value)" required>
+                                <div class="p-3 rounded-2xl bg-white border-2 border-brandBrown/20 peer-checked:border-brandBrown peer-checked:bg-brandBrown peer-checked:text-brandCream text-center transition font-bold text-sm flex flex-col items-center gap-1">
+                                    <i class="fa-solid fa-mobile-screen-button text-lg"></i>
+                                    <span>Vodafone Cash</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Payment Account Info Box -->
+                        <div id="payment-instructions" class="hidden bg-white p-3 rounded-xl border border-brandBrown/20 text-xs sm:text-sm text-brandBrown font-semibold">
+                            <!-- Filled dynamically -->
+                        </div>
+
+                        <!-- Mandatory Receipt Image Upload -->
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-brandBrown mb-1.5">
+                                Upload Payment Receipt Screenshot (Mandatory) <span class="text-red-600">*</span>
+                            </label>
+                            <div class="relative border-2 border-dashed border-brandBrown/40 rounded-2xl p-4 text-center bg-white hover:bg-brandCream/40 transition">
+                                <input type="file" id="payment-receipt" accept="image/*" onchange="previewReceipt(event)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                                <div id="receipt-placeholder" class="space-y-1 pointer-events-none">
+                                    <i class="fa-solid fa-cloud-arrow-up text-2xl text-brandBrown"></i>
+                                    <p class="text-xs font-bold text-brandBrown">Click here to upload payment screenshot</p>
+                                    <p class="text-[11px] text-brandBrownLight">Order cannot be completed without attaching the receipt</p>
+                                </div>
+                                <div id="receipt-preview-box" class="hidden space-y-2">
+                                    <img id="receipt-preview-img" src="" alt="Payment Receipt" class="max-h-36 mx-auto rounded-xl border border-brandBrown/20 object-contain">
+                                    <p class="text-xs text-green-700 font-bold"><i class="fa-solid fa-circle-check"></i> Receipt attached successfully (Click to change)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order Price Breakdown -->
+                    <div class="bg-white p-4 rounded-2xl border border-brandBrown/20 space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-brandBrownLight">Subtotal:</span>
+                            <span id="subtotal-price" class="font-bold">0 EGP</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-brandBrownLight">Shipping Fee:</span>
+                            <span id="shipping-price" class="font-bold">0 EGP</span>
+                        </div>
+                        <div class="border-t border-brandBrown/15 pt-2 flex justify-between text-base sm:text-lg font-extrabold text-brandBrown">
+                            <span>Total Amount Due:</span>
+                            <span id="total-price">0 EGP</span>
+                        </div>
+                    </div>
+
+                    <!-- Submit Order Button -->
+                    <button type="submit" class="w-full py-4 rounded-2xl bg-brandBrown hover:bg-brandBrownLight text-brandCream font-extrabold text-base sm:text-lg shadow-lg transition flex items-center justify-center gap-2 active:scale-98">
+                        <i class="fa-solid fa-check-double"></i>
+                        <span>Confirm & Place Order</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 3: ORDER SUCCESS RECEIPT ==================== -->
+    <div id="order-success-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-brandCream border-2 border-brandBrown rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="text-center mb-5">
+                <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-3xl shadow-md">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3 class="text-2xl font-extrabold text-brandBrown">Order Placed Successfully!</h3>
+                <p class="text-xs sm:text-sm text-brandBrownLight mt-1">Thank you for shopping with FARARH ACCESSORIES</p>
+            </div>
+
+            <div id="final-order-summary" class="bg-white rounded-2xl p-4 border border-brandBrown/20 text-xs sm:text-sm space-y-2 mb-5">
+                <!-- Filled dynamically -->
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button onclick="copyOrderDetails()" class="flex-1 py-3 px-4 rounded-2xl border-2 border-brandBrown text-brandBrown font-bold hover:bg-brandBrown/10 transition text-sm">
+                    <i class="fa-regular fa-copy mr-1"></i>
+                    Copy Order Summary
+                </button>
+                <button onclick="closeSuccessModal()" class="flex-1 py-3 px-4 rounded-2xl bg-brandBrown text-brandCream font-bold hover:bg-brandBrownLight transition text-sm">
+                    Back to Store
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 4: ADMIN PASSWORD PROMPT ==================== -->
+    <div id="password-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-brandCream border-2 border-brandBrown rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl">
+            <div class="w-14 h-14 bg-brandBrown text-brandCream rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-brandBrown mb-1">Admin Control Panel</h3>
+            <p class="text-xs text-brandBrownLight mb-5">Enter your password to customize store text, products, shipping & fields</p>
+            
+            <form onsubmit="verifyAdminPassword(event)" class="space-y-4">
+                <input type="password" id="admin-password-input" required placeholder="••••••••" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/30 text-center text-lg tracking-widest focus:border-brandBrown focus:outline-none">
+                <div class="flex gap-2">
+                    <button type="button" onclick="closePasswordModal()" class="flex-1 py-2.5 rounded-xl border border-brandBrown text-brandBrown font-bold text-sm">Cancel</button>
+                    <button type="submit" class="flex-1 py-2.5 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight">Unlock</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 5: ADMIN DASHBOARD (FULL CMS) ==================== -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+        <div class="bg-brandCream border-2 border-brandBrown rounded-3xl max-w-4xl w-full h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+            
+            <!-- Admin Header -->
+            <div class="bg-brandBrown text-brandCream px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-sliders text-xl"></i>
+                    <h3 class="text-lg sm:text-xl font-bold">FARARH Store CMS & Settings</h3>
+                </div>
+                <button onclick="closeAdminModal()" class="w-9 h-9 rounded-full bg-brandCream/15 hover:bg-brandCream/25 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="flex border-b border-brandBrown/20 bg-brandCreamDark/50 px-4 pt-2 gap-1.5 overflow-x-auto">
+                <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm bg-brandCream text-brandBrown border-t border-x border-brandBrown/20 shrink-0">
+                    <i class="fa-solid fa-receipt mr-1"></i> Customer Orders (<span id="admin-orders-count">0</span>)
+                </button>
+                <button onclick="switchAdminTab('products')" id="tab-btn-products" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-brandBrownLight hover:text-brandBrown shrink-0">
+                    <i class="fa-solid fa-gem mr-1"></i> Products & Specs
+                </button>
+                <button onclick="switchAdminTab('content')" id="tab-btn-content" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-brandBrownLight hover:text-brandBrown shrink-0">
+                    <i class="fa-solid fa-pen-to-square mr-1"></i> Edit Store Texts
+                </button>
+                <button onclick="switchAdminTab('fields')" id="tab-btn-fields" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-brandBrownLight hover:text-brandBrown shrink-0">
+                    <i class="fa-solid fa-list-check mr-1"></i> Custom Checkout Fields
+                </button>
+                <button onclick="switchAdminTab('shipping')" id="tab-btn-shipping" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-brandBrownLight hover:text-brandBrown shrink-0">
+                    <i class="fa-solid fa-truck mr-1"></i> Shipping Rates
+                </button>
+                <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="admin-tab-btn px-4 py-2.5 rounded-t-xl font-bold text-xs sm:text-sm text-brandBrownLight hover:text-brandBrown shrink-0">
+                    <i class="fa-solid fa-gear mr-1"></i> Payment & Password
+                </button>
+            </div>
+
+            <!-- Admin Content Area -->
+            <div class="flex-grow overflow-y-auto p-5 sm:p-6">
+                
+                <!-- TAB 0: CUSTOMER ORDERS (LIVE PUBLIC SUBMISSIONS) -->
+                <div id="admin-tab-orders" class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h4 class="font-extrabold text-brandBrown text-base">Incoming Customer Orders & Sales Analytics</h4>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs bg-green-100 text-green-800 px-3 py-1.5 rounded-full font-bold flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-green-600 animate-pulse"></span> Live Sync
+                            </span>
+                            <button onclick="exportOrdersToExcel()" class="px-3.5 py-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-file-excel text-sm"></i> Export to Excel
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sales Numbers Summary Cards -->
+                    <div class="grid grid-cols-3 gap-3">
+                        <div class="bg-white p-3.5 rounded-2xl border border-brandBrown/20 text-center shadow-sm">
+                            <p class="text-[11px] font-bold text-brandBrownLight uppercase">Total Orders</p>
+                            <p id="stat-total-orders" class="text-xl sm:text-2xl font-extrabold text-brandBrown mt-0.5">0</p>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-2xl border border-brandBrown/20 text-center shadow-sm">
+                            <p class="text-[11px] font-bold text-brandBrownLight uppercase">Total Revenue</p>
+                            <p id="stat-total-revenue" class="text-xl sm:text-2xl font-extrabold text-emerald-700 mt-0.5">0 EGP</p>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-2xl border border-brandBrown/20 text-center shadow-sm">
+                            <p class="text-[11px] font-bold text-brandBrownLight uppercase">Items Sold</p>
+                            <p id="stat-total-items" class="text-xl sm:text-2xl font-extrabold text-brandBrown mt-0.5">0</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <input type="search" id="order-search" oninput="renderAdminOrders()" placeholder="Search by order no., name, phone or governorate..." class="flex-1 px-3 py-2 rounded-xl bg-white border border-brandBrown/25 text-sm">
+                        <select id="order-status-filter" onchange="renderAdminOrders()" class="px-3 py-2 rounded-xl bg-white border border-brandBrown/25 text-sm font-semibold">
+                            <option value="">All statuses</option>
+                            <option>New</option><option>Confirmed</option><option>Shipped</option><option>Delivered</option><option>Cancelled</option>
+                        </select>
+                    </div>
+
+                    <div id="admin-orders-list" class="space-y-4">
+                        <p class="text-sm text-brandBrownLight text-center py-8">Loading orders...</p>
+                    </div>
+                </div>
+
+                <!-- TAB 1: PRODUCTS MANAGEMENT (WITH CUSTOM SPECS/FIELDS) -->
+                <div id="admin-tab-products" class="hidden space-y-6">
+                    <!-- Add / Edit Product Form -->
+                    <form id="product-form" onsubmit="saveProduct(event)" class="bg-white p-4 sm:p-5 rounded-2xl border border-brandBrown/20 space-y-4">
+                        <h4 id="product-form-title" class="font-extrabold text-brandBrown text-base">Add New Product</h4>
+                        <input type="hidden" id="edit-product-id">
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Product Name *</label>
+                                <input type="text" id="prod-name" required placeholder="e.g., Gold Zirconia Necklace" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Price (EGP) *</label>
+                                <input type="number" id="prod-price" required min="1" placeholder="250" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Category *</label>
+                                <input type="text" id="prod-category" required placeholder="Necklaces / Rings / Bracelets / Earrings" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Product Image URL or Upload</label>
+                                <div class="flex gap-2">
+                                    <input type="text" id="prod-img-url" placeholder="Image URL (optional)" class="flex-1 px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-xs">
+                                    <label class="px-3 py-2.5 rounded-xl bg-brandBrown text-brandCream text-xs font-bold cursor-pointer flex items-center shrink-0 hover:bg-brandBrownLight">
+                                        <i class="fa-solid fa-image mr-1"></i> Upload
+                                        <input type="file" accept="image/*" onchange="handleProductImageUpload(event)" class="hidden">
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold mb-1">Short Description</label>
+                            <input type="text" id="prod-desc" placeholder="e.g., 18K Gold Plated Stainless Steel, Tarnish-Free" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <!-- Dynamic Custom Attributes / Extra Fields for this Product -->
+                        <div class="bg-brandCream/50 p-3.5 rounded-xl border border-brandBrown/15 space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <label class="text-xs font-extrabold text-brandBrown">Extra Product Details / Custom Badges (e.g., Material, Size, Color)</label>
+                                <button type="button" onclick="addProductSpecRow()" class="px-2.5 py-1 rounded-lg bg-brandBrown text-brandCream text-xs font-bold hover:bg-brandBrownLight">
+                                    <i class="fa-solid fa-plus mr-1"></i> Add Field
+                                </button>
+                            </div>
+                            <div id="product-specs-container" class="space-y-2">
+                                <!-- Dynamic rows injected here -->
+                            </div>
+                        </div>
+
+                        <label class="flex items-center gap-2 text-xs font-bold cursor-pointer">
+                            <input type="checkbox" id="prod-instock" checked class="w-4 h-4 accent-[#5A2D12]"> Available in stock (untick to show "Sold out")
+                        </label>
+
+                        <div class="flex gap-2 pt-1">
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight">
+                                <i class="fa-solid fa-save mr-1"></i> Save Product
+                            </button>
+                            <button type="button" id="cancel-edit-btn" onclick="resetProductForm()" class="hidden px-4 py-2.5 rounded-xl border border-brandBrown text-brandBrown font-bold text-sm">
+                                Cancel Edit
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Existing Products List -->
+                    <div>
+                        <h4 class="font-extrabold text-brandBrown mb-3">Current Store Products (Edit Price, Details, or Delete)</h4>
+                        <div id="admin-products-list" class="space-y-2.5">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: EDIT WEBSITE TEXTS & HEADINGS -->
+                <div id="admin-tab-content" class="hidden space-y-6">
+                    <form onsubmit="saveSiteTexts(event)" class="bg-white p-5 rounded-2xl border border-brandBrown/20 space-y-4">
+                        <h4 class="font-extrabold text-brandBrown text-base">Customize Website Texts & Headings</h4>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Header Brand Title</label>
+                                <input type="text" id="text-header-title" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Header Brand Subtitle</label>
+                                <input type="text" id="text-header-subtitle" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold mb-1">Hero Banner Main Headline</label>
+                            <input type="text" id="text-hero-title" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold mb-1">Hero Banner Description</label>
+                            <textarea id="text-hero-desc" rows="2" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm"></textarea>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Products Section Title</label>
+                                <input type="text" id="text-section-title" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Products Section Subtitle</label>
+                                <input type="text" id="text-section-subtitle" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold mb-1">Footer Tagline</label>
+                            <input type="text" id="text-footer-tagline" required class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight">
+                            <i class="fa-solid fa-check mr-1"></i> Save Website Texts
+                        </button>
+                    </form>
+                </div>
+
+                <!-- TAB 3: CUSTOM CHECKOUT DATA FIELDS -->
+                <div id="admin-tab-fields" class="hidden space-y-6">
+                    <form onsubmit="addCustomCheckoutField(event)" class="bg-white p-5 rounded-2xl border border-brandBrown/20 space-y-4">
+                        <h4 class="font-extrabold text-brandBrown text-base">Add New Customer Input Field to Checkout</h4>
+                        <p class="text-xs text-brandBrownLight">Add extra fields for customers to fill when placing an order (e.g., Instagram Handle, Gift Card Message, Alternative Phone).</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Field Label *</label>
+                                <input type="text" id="new-field-label" required placeholder="e.g., Instagram Username" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Placeholder Hint</label>
+                                <input type="text" id="new-field-placeholder" placeholder="e.g., @username" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1">Requirement</label>
+                                <select id="new-field-required" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm font-semibold">
+                                    <option value="false">Optional</option>
+                                    <option value="true">Required (*)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight">
+                            <i class="fa-solid fa-plus mr-1"></i> Add Field to Checkout
+                        </button>
+                    </form>
+
+                    <div class="bg-white p-5 rounded-2xl border border-brandBrown/20">
+                        <h4 class="font-extrabold text-brandBrown mb-3">Active Custom Checkout Fields</h4>
+                        <div id="admin-custom-fields-list" class="space-y-2.5">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: GOVERNORATES & SHIPPING RATES -->
+                <div id="admin-tab-shipping" class="hidden space-y-6">
+                    <!-- Add Governorate Form -->
+                    <form onsubmit="addGovernorate(event)" class="bg-white p-4 sm:p-5 rounded-2xl border border-brandBrown/20 flex flex-col sm:flex-row gap-3 items-end">
+                        <div class="w-full sm:flex-1">
+                            <label class="block text-xs font-bold mb-1">New Governorate / City Name *</label>
+                            <input type="text" id="new-gov-name" required placeholder="e.g., Cairo / Alexandria / Monufia..." class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+                        <div class="w-full sm:w-44">
+                            <label class="block text-xs font-bold mb-1">Shipping Fee (EGP) *</label>
+                            <input type="number" id="new-gov-price" required min="0" placeholder="60" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+                        <button type="submit" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight shrink-0">
+                            <i class="fa-solid fa-plus mr-1"></i> Add Governorate
+                        </button>
+                    </form>
+
+                    <!-- Governorates List -->
+                    <div class="bg-white p-4 sm:p-5 rounded-2xl border border-brandBrown/20">
+                        <h4 class="font-extrabold text-brandBrown mb-3">Edit Shipping Rates by Governorate</h4>
+                        <div id="admin-gov-list" class="space-y-2.5">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: PAYMENT NUMBERS & PASSWORD SETTINGS -->
+                <div id="admin-tab-settings" class="hidden space-y-6">
+                    <form onsubmit="saveStoreSettings(event)" class="bg-white p-5 rounded-2xl border border-brandBrown/20 space-y-4">
+                        <h4 class="font-extrabold text-brandBrown text-base">Payment Accounts & Admin Password</h4>
+                        
+                        <div>
+                            <label class="block text-xs font-bold mb-1">InstaPay Address / Number Shown to Customers</label>
+                            <input type="text" id="setting-instapay" required placeholder="e.g., fararh@instapay or 010xxxxxxxx" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold mb-1">Vodafone Cash Number Shown to Customers</label>
+                            <input type="text" id="setting-vodafone" required placeholder="e.g., 010xxxxxxxx" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <div class="border-t border-brandBrown/15 pt-4">
+                            <label class="block text-xs font-bold mb-1">New-Order Notification Email (you get an email for every order — separate several with commas)</label>
+                            <input type="text" id="setting-notify-email" required placeholder="you@example.com" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                            <div class="flex flex-wrap items-center gap-3 mt-2">
+                                <button type="button" onclick="sendTestEmail()" class="px-3 py-1.5 rounded-lg border border-brandBrown text-brandBrown text-xs font-bold hover:bg-brandBrown/10"><i class="fa-solid fa-paper-plane mr-1"></i> Send test email (to the saved address)</button>
+                                <a id="sheet-link" href="#" target="_blank" rel="noopener" class="hidden text-xs font-bold text-emerald-700 underline"><i class="fa-solid fa-table mr-1"></i> Open orders Google Sheet</a>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-brandBrown/15 pt-4">
+                            <label class="block text-xs font-bold mb-1">Change Admin Password (Default: 123) — leave empty to keep the current one</label>
+                            <input type="text" id="setting-password" minlength="3" autocomplete="off" placeholder="Leave empty to keep current password" class="w-full px-3 py-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/25 text-sm">
+                        </div>
+
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-brandBrown text-brandCream font-bold text-sm hover:bg-brandBrownLight">
+                            <i class="fa-solid fa-check mr-1"></i> Save Settings
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== RECEIPT VIEWER (ADMIN) ==================== -->
+    <div id="receipt-viewer" class="fixed inset-0 z-[60] hidden bg-black/80 flex items-center justify-center p-4" onclick="closeReceiptViewer()">
+        <div class="relative max-w-lg w-full max-h-[90vh] overflow-auto bg-brandCream rounded-2xl p-3 border-2 border-brandBrown" onclick="event.stopPropagation()">
+            <button onclick="closeReceiptViewer()" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-brandBrown text-brandCream flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+            <p id="receipt-viewer-status" class="text-center text-sm font-bold text-brandBrown py-10">Loading receipt...</p>
+            <img id="receipt-viewer-img" alt="Payment receipt" class="hidden w-full rounded-xl">
+        </div>
+    </div>
+
+    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-[70] hidden bg-brandBrownDark text-brandCream px-5 py-3.5 rounded-2xl shadow-xl border border-brandCream/20 flex items-center gap-3 text-sm font-bold transition-all">
+        <i id="toast-icon" class="fa-solid fa-circle-info text-lg"></i>
+        <span id="toast-msg"></span>
+    </div>
+
+    <script>
+        // ================= FARARH STORE — client (talks to Google Apps Script) =================
+        // لو الموقع متخدّم من Apps Script (Index.html جوه المشروع) سيب API_URL فاضي.
+        // لو مستضيفه بره (GitHub Pages مثلًا) حط هنا رابط الـ Web App اللي بينتهي بـ /exec
+        const API_URL = "https://script.google.com/macros/s/AKfycbxbxw6XLUpWW6wn75hT9UdDPItRu8NZqgnNSlbIs1ioNnhCRoAi_rclFIUAgLFkTTb3/exec";
+
+        const PLACEHOLDER_IMG = "https://placehold.co/600x600/FAF4E8/5A2D12?text=FARARH";
+        const LS_CONFIG = "fararh_config_v2";
+        const LS_CART = "fararh_cart_v2";
+        const ORDER_STATUSES = ["New", "Confirmed", "Shipped", "Delivered", "Cancelled"];
+
+        const defaultSiteTexts = {
+            headerTitle: "FARARH",
+            headerSubtitle: "Accessories Store",
+            heroTitle: "Timeless Elegance Crafted For You",
+            heroDesc: "Discover a curated collection of modern accessories, dainty necklaces, statement rings, and bracelets designed to elevate your everyday style.",
+            sectionTitle: "Featured Collection",
+            sectionSubtitle: "Select your favorite piece and adjust quantity before adding to bag",
+            footerTagline: "Crafted with love & elegance"
+        };
+
+        // -------------------- STATE --------------------
+        let products = [];
+        let governorates = [];
+        let settings = { instaPay: "", vodafoneCash: "" };
+        let siteTexts = { ...defaultSiteTexts };
+        let customFields = [];
+        let orders = [];
+        let cart = [];                 // [{id, qty}] — prices always come from live products
+        let categoriesList = ["All"];
+        let selectedCategory = "All";
+        let uploadedReceiptBase64 = null;
+        let lastOrderText = "";
+        let tempUploadedProductImg = "";
+        let adminPwd = null;
+        let adminNotifyEmail = "";
+        let ordersTimer = null;
+        let configLoaded = false;
+        let configSig = "";
+        let submitting = false;
+
+        // -------------------- HELPERS --------------------
+        function esc(v) {
+            return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+        }
+        function lsGet(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+        function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+        function waNumber(phone) {
+            let d = String(phone || "").replace(/\D/g, "");
+            if (d.startsWith("00")) d = d.slice(2);
+            else if (d.startsWith("0")) d = "20" + d.slice(1);
+            return d;
+        }
+
+        // Double-click-to-confirm (window.confirm can be blocked inside Apps Script's iframe)
+        const armedMap = {};
+        function armed(key, message) {
+            const t = Date.now();
+            if (armedMap[key] && t - armedMap[key] < 3500) { delete armedMap[key]; return true; }
+            armedMap[key] = t;
+            showToast(message || "Click again to confirm", true);
+            return false;
+        }
+
+        // -------------------- API (Apps Script) --------------------
+        function api(action, payload = {}) {
+            return new Promise((resolve, reject) => {
+                if (window.google && google.script && google.script.run) {
+                    google.script.run
+                        .withSuccessHandler(res => (res && res.ok) ? resolve(res.data) : reject(new Error((res && res.error) || "Server error")))
+                        .withFailureHandler(err => reject(new Error((err && err.message) || String(err))))
+                        .apiCall(action, payload);
+                } else if (API_URL) {
+                    fetch(API_URL, {
+                        method: "POST",
+                        headers: { "Content-Type": "text/plain;charset=utf-8" },
+                        body: JSON.stringify({ action, ...payload })
+                    })
+                        .then(r => r.json())
+                        .then(res => res.ok ? resolve(res.data) : reject(new Error(res.error || "Server error")))
+                        .catch(() => reject(new Error("Could not reach the server. Check your connection.")));
+                } else {
+                    reject(new Error("Backend not connected (set API_URL or open the site from the Apps Script link)."));
+                }
+            });
+        }
+
+        // -------------------- CONFIG LOADING --------------------
+        function applyConfig(c) {
+            products = Array.isArray(c.products) ? c.products : [];
+            governorates = Array.isArray(c.governorates) ? c.governorates : [];
+            settings = c.settings || settings;
+            siteTexts = { ...defaultSiteTexts, ...(c.siteTexts || {}) };
+            customFields = Array.isArray(c.customFields) ? c.customFields : [];
+            configLoaded = true;
+            configSig = JSON.stringify(c);
+
+            // drop cart lines whose product no longer exists
+            cart = cart.filter(i => products.some(p => p.id === i.id));
+            persistCart();
+            updateCartBadge();
+
+            applySiteTexts();
+            renderCategories();
+            renderProducts();
+
+            if (!document.getElementById('admin-modal').classList.contains('hidden')) {
+                renderAdminProducts();
+                renderAdminSiteTexts();
+                renderAdminCustomFields();
+                renderAdminGovernorates();
+            }
+            if (!document.getElementById('cart-modal').classList.contains('hidden')) {
+                renderCartItems();
+                updateCartTotals();
+            }
+        }
+
+        async function loadConfig(force = false) {
+            try {
+                const c = await api("getConfig");
+                if (force || JSON.stringify(c) !== configSig) {
+                    applyConfig(c);
+                    lsSet(LS_CONFIG, c);
+                }
+            } catch (err) {
+                console.error(err);
+                if (!configLoaded) showConfigError(err.message);
+            }
+        }
+
+        function showConfigError(msg) {
+            document.getElementById('products-grid').innerHTML = `
+                <div class="col-span-full text-center py-12 bg-white rounded-3xl border border-brandBrown/15">
+                    <i class="fa-solid fa-triangle-exclamation text-3xl text-brandBrown/40 mb-2"></i>
+                    <p class="font-bold text-brandBrown">Could not load the store</p>
+                    <p class="text-xs text-brandBrownLight mt-1 mb-3">${esc(msg)}</p>
+                    <button onclick="retryLoad()" class="px-4 py-2 rounded-xl bg-brandBrown text-brandCream text-xs font-bold">Try again</button>
+                </div>`;
+        }
+        function retryLoad() {
+            document.getElementById('products-grid').innerHTML = loadingHtml();
+            loadConfig(true);
+        }
+        function loadingHtml() {
+            return `<div class="col-span-full text-center py-16 text-brandBrownLight font-bold"><i class="fa-solid fa-circle-notch fa-spin mr-2"></i>Loading collection...</div>`;
+        }
+
+        function initStore() {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            cart = (lsGet(LS_CART) || []).filter(i => i && Number.isFinite(i.id) && i.qty > 0);
+            applySiteTexts();
+            updateCartBadge();
+
+            const cached = lsGet(LS_CONFIG);
+            if (cached && cached.products) {
+                applyConfig(cached);            // instant first paint, refreshed below
+            } else {
+                document.getElementById('products-grid').innerHTML = loadingHtml();
+            }
+            loadConfig();
+            // pick up admin changes automatically (only re-renders when something changed)
+            setInterval(() => {
+                if (document.hidden) return;
+                if (!document.getElementById('admin-modal').classList.contains('hidden')) return;
+                loadConfig();
+            }, 60000);
+        }
+        window.addEventListener('load', initStore);
+
+        function applySiteTexts() {
+            document.getElementById('ui-header-title').textContent = siteTexts.headerTitle;
+            document.getElementById('ui-header-subtitle').textContent = siteTexts.headerSubtitle;
+            document.getElementById('ui-hero-title').textContent = siteTexts.heroTitle;
+            document.getElementById('ui-hero-desc').textContent = siteTexts.heroDesc;
+            document.getElementById('ui-section-title').textContent = siteTexts.sectionTitle;
+            document.getElementById('ui-section-subtitle').textContent = siteTexts.sectionSubtitle;
+            document.getElementById('ui-footer-tagline').textContent = siteTexts.footerTagline;
+        }
+
+        // -------------------- TOAST --------------------
+        let toastTimer = null;
+        function showToast(message, isError = false) {
+            const toast = document.getElementById('toast-box');
+            document.getElementById('toast-msg').textContent = message;
+            document.getElementById('toast-icon').className = isError ? "fa-solid fa-triangle-exclamation text-red-400 text-lg" : "fa-solid fa-circle-check text-green-400 text-lg";
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+        // -------------------- STOREFRONT --------------------
+        function renderCategories() {
+            categoriesList = ["All", ...new Set(products.map(p => p.category))];
+            if (!categoriesList.includes(selectedCategory)) selectedCategory = "All";
+            document.getElementById('category-filters').innerHTML = categoriesList.map((cat, i) => `
+                <button onclick="filterByCategory(${i})"
+                    class="px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition ${selectedCategory === cat ? 'bg-brandBrown text-brandCream shadow' : 'bg-white text-brandBrown border border-brandBrown/20 hover:bg-brandBrown/10'}">
+                    ${esc(cat)}
+                </button>`).join('');
+        }
+
+        function filterByCategory(index) {
+            selectedCategory = categoriesList[index] || "All";
+            renderCategories();
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const filtered = selectedCategory === "All" ? products : products.filter(p => p.category === selectedCategory);
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 text-brandBrownLight font-bold">No products available in this category yet.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(prod => {
+                const soldOut = prod.inStock === false;
+                const specsHtml = (prod.specs && prod.specs.length > 0)
+                    ? `<div class="flex flex-wrap gap-1.5 mb-3">
+                        ${prod.specs.map(s => `<span class="text-[11px] bg-brandCreamDark/80 text-brandBrown px-2.5 py-0.5 rounded-lg font-semibold border border-brandBrown/10">${esc(s.label)}: <strong>${esc(s.value)}</strong></span>`).join('')}
+                       </div>` : '';
+
+                return `
+                <div class="bg-white rounded-3xl border border-brandBrown/15 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group ${soldOut ? 'opacity-90' : ''}">
+                    <div>
+                        <div class="relative h-60 bg-brandCreamDark/50 overflow-hidden">
+                            <img src="${esc(prod.image || PLACEHOLDER_IMG)}" alt="${esc(prod.name)}" loading="lazy"
+                                onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ${soldOut ? 'grayscale' : ''}">
+                            <span class="absolute top-3 left-3 bg-brandCream/95 text-brandBrown text-xs font-extrabold px-3 py-1 rounded-full shadow-sm border border-brandBrown/15">${esc(prod.category)}</span>
+                            ${soldOut ? `<span class="absolute top-3 right-3 bg-red-700 text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">Sold out</span>` : ''}
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-extrabold text-lg text-brandBrown mb-1">${esc(prod.name)}</h4>
+                            <p class="text-xs text-brandBrownLight line-clamp-2 mb-3 leading-relaxed">${esc(prod.desc || '')}</p>
+                            ${specsHtml}
+                            <div class="text-xl font-extrabold text-brandBrown">${esc(prod.price)} <span class="text-xs font-bold">EGP</span></div>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-2 border-t border-brandBrown/10 space-y-3">
+                        <div class="flex items-center justify-between bg-brandCream/70 px-3 py-2 rounded-2xl border border-brandBrown/15">
+                            <span class="text-xs font-bold text-brandBrown">Quantity:</span>
+                            <div class="flex items-center gap-3">
+                                <button type="button" ${soldOut ? 'disabled' : ''} onclick="changeCardQty(${prod.id}, -1)" class="w-7 h-7 rounded-full bg-white border border-brandBrown/30 text-brandBrown font-bold flex items-center justify-center hover:bg-brandBrown hover:text-brandCream transition">-</button>
+                                <span id="qty-val-${prod.id}" class="font-extrabold text-sm w-5 text-center">1</span>
+                                <button type="button" ${soldOut ? 'disabled' : ''} onclick="changeCardQty(${prod.id}, 1)" class="w-7 h-7 rounded-full bg-white border border-brandBrown/30 text-brandBrown font-bold flex items-center justify-center hover:bg-brandBrown hover:text-brandCream transition">+</button>
+                            </div>
+                        </div>
+                        <button ${soldOut ? 'disabled' : ''} onclick="addToCart(${prod.id})" class="w-full py-3 rounded-2xl ${soldOut ? 'bg-gray-400 cursor-not-allowed' : 'bg-brandBrown hover:bg-brandBrownLight active:scale-95'} text-brandCream font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm">
+                            <i class="fa-solid ${soldOut ? 'fa-ban' : 'fa-cart-plus'}"></i>
+                            <span>${soldOut ? 'Sold out' : 'Add to Bag'}</span>
+                        </button>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        function changeCardQty(productId, delta) {
+            const el = document.getElementById(`qty-val-${productId}`);
+            if (!el) return;
+            el.textContent = Math.min(50, Math.max(1, (parseInt(el.textContent) || 1) + delta));
+        }
+
+        // -------------------- CART --------------------
+        function persistCart() { lsSet(LS_CART, cart); }
+
+        function cartDetailed() {
+            return cart.map(i => {
+                const p = products.find(x => x.id === i.id);
+                return p ? { ...p, qty: i.qty } : null;
+            }).filter(Boolean);
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product || product.inStock === false) return;
+            const qtyEl = document.getElementById(`qty-val-${productId}`);
+            const quantity = parseInt(qtyEl.textContent) || 1;
+
+            const existing = cart.find(i => i.id === productId);
+            if (existing) existing.qty = Math.min(50, existing.qty + quantity);
+            else cart.push({ id: productId, qty: quantity });
+            persistCart();
+
+            qtyEl.textContent = "1";
+            updateCartBadge();
+            document.getElementById('added-item-summary').textContent = `Added (${quantity} × ${product.name}) to your shopping bag.`;
+            document.getElementById('choice-modal').classList.remove('hidden');
+        }
+
+        function closeChoiceModal() { document.getElementById('choice-modal').classList.add('hidden'); }
+        function goToCartFromChoice() { closeChoiceModal(); openCartModal(); }
+
+        function updateCartBadge() {
+            document.getElementById('cart-badge').textContent = cart.reduce((s, i) => s + i.qty, 0);
+        }
+
+        function openCartModal() {
+            renderCartItems();
+            renderGovernorateSelect();
+            renderDynamicCheckoutFields();
+            updateCartTotals();
+            document.getElementById('cart-modal').classList.remove('hidden');
+        }
+        function closeCartModal() { document.getElementById('cart-modal').classList.add('hidden'); }
+
+        function renderCartItems() {
+            const container = document.getElementById('cart-items-container');
+            const checkoutForm = document.getElementById('checkout-form');
+            const items = cartDetailed();
+
+            document.getElementById('cart-items-count-label').textContent = `${items.reduce((s, i) => s + i.qty, 0)} item(s)`;
+
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 bg-white rounded-2xl border border-brandBrown/15">
+                        <i class="fa-solid fa-bag-shopping text-4xl text-brandBrown/30 mb-2"></i>
+                        <p class="font-bold text-brandBrownLight text-sm">Your shopping bag is currently empty</p>
+                        <button onclick="closeCartModal()" class="mt-3 px-4 py-2 rounded-xl bg-brandBrown text-brandCream text-xs font-bold">Browse Collection</button>
+                    </div>`;
+                checkoutForm.classList.add('hidden');
+                return;
+            }
+
+            checkoutForm.classList.remove('hidden');
+            container.innerHTML = items.map(item => `
+                <div class="bg-white p-3 rounded-2xl border border-brandBrown/15 flex items-center justify-between gap-3">
+                    <img src="${esc(item.image || PLACEHOLDER_IMG)}" alt="${esc(item.name)}" onerror="this.onerror=null;this.src='https://placehold.co/100x100/FAF4E8/5A2D12?text=F'" class="w-14 h-14 rounded-xl object-cover shrink-0">
+                    <div class="flex-grow">
+                        <h5 class="font-bold text-sm text-brandBrown">${esc(item.name)}</h5>
+                        <p class="text-xs text-brandBrownLight font-semibold">${esc(item.price)} EGP each</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="updateCartItemQty(${item.id}, -1)" class="w-7 h-7 rounded-full bg-brandCream text-brandBrown font-bold text-xs flex items-center justify-center border border-brandBrown/20">-</button>
+                        <span class="font-extrabold text-sm w-4 text-center">${item.qty}</span>
+                        <button type="button" onclick="updateCartItemQty(${item.id}, 1)" class="w-7 h-7 rounded-full bg-brandCream text-brandBrown font-bold text-xs flex items-center justify-center border border-brandBrown/20">+</button>
+                        <button type="button" onclick="removeCartItem(${item.id})" class="text-red-500 hover:text-red-700 ml-1 p-1" title="Remove">
+                            <i class="fa-solid fa-trash-can text-sm"></i>
+                        </button>
+                    </div>
+                </div>`).join('');
+        }
+
+        function updateCartItemQty(id, delta) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+            item.qty = Math.min(50, item.qty + delta);
+            if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+            persistCart(); updateCartBadge(); renderCartItems(); updateCartTotals();
+        }
+
+        function removeCartItem(id) {
+            cart = cart.filter(i => i.id !== id);
+            persistCart(); updateCartBadge(); renderCartItems(); updateCartTotals();
+        }
+
+        function renderGovernorateSelect() {
+            const select = document.getElementById('cust-gov');
+            const currentVal = select.value;
+            select.innerHTML = `<option value="" disabled ${!currentVal ? 'selected' : ''}>-- Choose your governorate --</option>` +
+                governorates.map(g => `<option value="${g.id}" ${currentVal == g.id ? 'selected' : ''}>${esc(g.name)} (Shipping: ${esc(g.price)} EGP)</option>`).join('');
+        }
+
+        function renderDynamicCheckoutFields() {
+            const container = document.getElementById('dynamic-checkout-fields');
+            const saved = {};
+            container.querySelectorAll('.custom-checkout-input').forEach(i => { saved[i.dataset.customFieldId] = i.value; });
+            container.innerHTML = (customFields || []).map(field => `
+                <div>
+                    <label class="block text-sm font-bold mb-1.5">
+                        ${esc(field.label)} ${field.required ? '<span class="text-red-600">*</span>' : ''}
+                    </label>
+                    <input type="text" data-custom-field-id="${field.id}" value="${esc(saved[field.id] || '')}" ${field.required ? 'required' : ''} maxlength="300" placeholder="${esc(field.placeholder || '')}"
+                        class="custom-checkout-input w-full px-4 py-3 rounded-2xl bg-white border border-brandBrown/25 focus:border-brandBrown focus:outline-none text-sm">
+                </div>`).join('');
+        }
+
+        function updateCartTotals() {
+            const subtotal = cartDetailed().reduce((s, i) => s + i.price * i.qty, 0);
+            const selectedGov = governorates.find(g => g.id == document.getElementById('cust-gov').value);
+            const shipping = selectedGov ? Number(selectedGov.price) : 0;
+            document.getElementById('subtotal-price').textContent = `${subtotal} EGP`;
+            document.getElementById('shipping-price').textContent = selectedGov ? `${shipping} EGP` : `Select governorate`;
+            document.getElementById('total-price').textContent = `${subtotal + shipping} EGP`;
+        }
+
+        // -------------------- PAYMENT & RECEIPT --------------------
+        function handlePaymentMethodChange(method) {
+            const box = document.getElementById('payment-instructions');
+            box.classList.remove('hidden');
+            const isInsta = method === "InstaPay";
+            box.innerHTML = `
+                <p class="mb-1 text-brandBrownLight">Please transfer the total amount via <strong>${isInsta ? 'InstaPay' : 'Vodafone Cash'}</strong> to:</p>
+                <p class="text-base font-extrabold text-brandBrown select-all bg-brandCream p-2 rounded-lg text-center border border-brandBrown/20">${esc(isInsta ? settings.instaPay : settings.vodafoneCash)}</p>`;
+        }
+
+        // Compress image so uploads stay small and fast
+        function compressImage(file, maxWidth = 900, quality = 0.75) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error("Could not read the image."));
+                reader.onload = e => {
+                    const img = new Image();
+                    img.onerror = () => reject(new Error("This file is not a valid image."));
+                    img.onload = () => {
+                        const scale = Math.min(1, maxWidth / img.width);
+                        const canvas = document.createElement('canvas');
+                        canvas.width = Math.round(img.width * scale);
+                        canvas.height = Math.round(img.height * scale);
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = "#ffffff";
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+                        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                        resolve(canvas.toDataURL('image/jpeg', quality));
+                    };
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        async function previewReceipt(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            try {
+                uploadedReceiptBase64 = await compressImage(file);
+                document.getElementById('receipt-preview-img').src = uploadedReceiptBase64;
+                document.getElementById('receipt-placeholder').classList.add('hidden');
+                document.getElementById('receipt-preview-box').classList.remove('hidden');
+            } catch (err) {
+                uploadedReceiptBase64 = null;
+                showToast(err.message, true);
+            }
+        }
+
+        async function submitOrder(event) {
+            event.preventDefault();
+            if (submitting) return;
+            if (cart.length === 0) return showToast("Your bag is empty!", true);
+            if (!uploadedReceiptBase64) return showToast("Order cannot be completed without uploading a payment receipt screenshot!", true);
+
+            const govId = document.getElementById('cust-gov').value;
+            const paymentMethodEl = document.querySelector('input[name="paymentMethod"]:checked');
+            if (!govId || !paymentMethodEl) return showToast("Please complete all required fields and choose a payment method.", true);
+
+            const custom = [...document.querySelectorAll('.custom-checkout-input')]
+                .map(i => ({ id: Number(i.dataset.customFieldId), value: i.value.trim() }));
+
+            const btn = document.querySelector('#checkout-form button[type="submit"]');
+            const btnHtml = btn.innerHTML;
+            submitting = true;
+            btn.disabled = true;
+            btn.classList.add('opacity-70');
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i><span>Placing your order...</span>';
+
+            const receiptForSummary = uploadedReceiptBase64;
+            try {
+                const res = await api("placeOrder", {
+                    name: document.getElementById('cust-name').value.trim(),
+                    phone: document.getElementById('cust-phone').value.trim(),
+                    govId,
+                    address: document.getElementById('cust-address').value.trim(),
+                    paymentMethod: paymentMethodEl.value,
+                    items: cart.map(i => ({ id: i.id, qty: i.qty })),
+                    custom,
+                    receipt: uploadedReceiptBase64
+                });
+                showOrderSuccess(res, receiptForSummary);
+
+                cart = [];
+                persistCart();
+                uploadedReceiptBase64 = null;
+                updateCartBadge();
+                document.getElementById('checkout-form').reset();
+                document.getElementById('receipt-placeholder').classList.remove('hidden');
+                document.getElementById('receipt-preview-box').classList.add('hidden');
+                document.getElementById('payment-instructions').classList.add('hidden');
+                closeCartModal();
+                document.getElementById('order-success-modal').classList.remove('hidden');
+            } catch (err) {
+                showToast(err.message || "Could not place the order. Please try again.", true);
+            } finally {
+                submitting = false;
+                btn.disabled = false;
+                btn.classList.remove('opacity-70');
+                btn.innerHTML = btnHtml;
+            }
+        }
+
+        function showOrderSuccess(res, receiptImg) {
+            const customHtml = (res.answers || []).map(a => `<div><span class="font-bold">${esc(a.label)}:</span> ${esc(a.value)}</div>`).join('');
+            const itemsHtml = res.items.map(i => `<li>• ${esc(i.name)} (Qty: ${i.qty}) = ${i.lineTotal} EGP</li>`).join('');
+            document.getElementById('final-order-summary').innerHTML = `
+                <div class="flex justify-between border-b pb-1.5">
+                    <span class="font-bold">Order ID:</span>
+                    <span class="font-extrabold text-brandBrown">${esc(res.orderId)}</span>
+                </div>
+                <div><span class="font-bold">Customer:</span> ${esc(res.name)} (${esc(res.phone)})</div>
+                <div><span class="font-bold">Address:</span> ${esc(res.governorate)} - ${esc(res.address)}</div>
+                ${customHtml}
+                <div><span class="font-bold">Payment Method:</span> ${esc(res.paymentMethod)}</div>
+                <div class="border-t pt-1.5">
+                    <span class="font-bold block mb-1">Items Ordered:</span>
+                    <ul class="space-y-1 text-brandBrownLight">${itemsHtml}</ul>
+                </div>
+                <div class="border-t pt-1.5 flex justify-between font-extrabold text-base text-brandBrown">
+                    <span>Total Paid (incl. ${res.shipping} EGP shipping):</span>
+                    <span>${res.total} EGP</span>
+                </div>
+                <div class="pt-2 text-center">
+                    <span class="text-xs font-bold text-green-700 block mb-1">Attached Payment Receipt:</span>
+                    <img src="${receiptImg}" class="max-h-28 mx-auto rounded-lg border border-brandBrown/20">
+                </div>`;
+            lastOrderText = `New Order - FARARH ACCESSORIES\nOrder ID: ${res.orderId}\nName: ${res.name}\nPhone: ${res.phone}\nGovernorate: ${res.governorate}\nAddress: ${res.address}\n${(res.answers || []).map(a => `${a.label}: ${a.value}\n`).join('')}Payment Method: ${res.paymentMethod}\n\nItems:\n${res.items.map(i => `- ${i.name} (×${i.qty}): ${i.lineTotal} EGP`).join('\n')}\n\nShipping: ${res.shipping} EGP\nTotal: ${res.total} EGP`;
+        }
+
+        function copyOrderDetails() {
+            const t = document.createElement("textarea");
+            t.value = lastOrderText;
+            document.body.appendChild(t);
+            t.select();
+            try { document.execCommand("copy"); showToast("Order summary copied to clipboard!"); }
+            catch (e) { showToast("Could not copy automatically.", true); }
+            document.body.removeChild(t);
+        }
+
+        function closeSuccessModal() { document.getElementById('order-success-modal').classList.add('hidden'); }
+
+        // -------------------- ADMIN: LOGIN --------------------
+        function openPasswordModal() {
+            document.getElementById('admin-password-input').value = "";
+            document.getElementById('password-modal').classList.remove('hidden');
+            setTimeout(() => document.getElementById('admin-password-input').focus(), 100);
+        }
+        function closePasswordModal() { document.getElementById('password-modal').classList.add('hidden'); }
+
+        async function verifyAdminPassword(event) {
+            event.preventDefault();
+            const btn = event.target.querySelector('button[type="submit"]');
+            const pwd = document.getElementById('admin-password-input').value;
+            btn.disabled = true; btn.textContent = "Checking...";
+            try {
+                await api("adminLogin", { password: pwd });
+                adminPwd = pwd;
+                closePasswordModal();
+                openAdminDashboard();
+            } catch (err) {
+                showToast(err.message, true);
+            } finally {
+                btn.disabled = false; btn.textContent = "Unlock";
+            }
+        }
+
+        function adminCall(action, payload = {}) {
+            return api(action, { password: adminPwd, ...payload }).catch(err => {
+                if (/password|attempts/i.test(err.message)) closeAdminModal();
+                throw err;
+            });
+        }
+
+        function openAdminDashboard() {
+            renderAdminProducts();
+            renderAdminSiteTexts();
+            renderAdminCustomFields();
+            renderAdminGovernorates();
+            loadAdminSettings();
+            switchAdminTab('orders');
+            document.getElementById('admin-modal').classList.remove('hidden');
+            loadOrders();
+            clearInterval(ordersTimer);
+            ordersTimer = setInterval(loadOrders, 30000);
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+            document.getElementById('receipt-viewer').classList.add('hidden');
+            clearInterval(ordersTimer);
+            adminPwd = null;
+            orders = [];
+            loadConfig(true);
+        }
+
+        const ADMIN_TABS = ['orders', 'products', 'content', 'fields', 'shipping', 'settings'];
+        function switchAdminTab(name) {
+            ADMIN_TABS.forEach(t => {
+                document.getElementById(`admin-tab-${t}`).classList.toggle('hidden', t !== name);
+                const b = document.getElementById(`tab-btn-${t}`);
+                const on = t === name;
+                ['bg-brandCream', 'text-brandBrown', 'border-t', 'border-x', 'border-brandBrown/20'].forEach(c => b.classList.toggle(c, on));
+                ['text-brandBrownLight', 'hover:text-brandBrown'].forEach(c => b.classList.toggle(c, !on));
+            });
+        }
+
+        // -------------------- ADMIN: ORDERS --------------------
+        async function loadOrders() {
+            if (!adminPwd) return;
+            try {
+                orders = await adminCall("adminGetOrders");
+                document.getElementById('admin-orders-count').textContent = orders.length;
+                renderAdminOrders();
+            } catch (err) { console.error(err); }
+        }
+
+        function statusColor(s) {
+            return { New: 'bg-amber-100 text-amber-800', Confirmed: 'bg-blue-100 text-blue-800', Shipped: 'bg-indigo-100 text-indigo-800', Delivered: 'bg-green-100 text-green-800', Cancelled: 'bg-red-100 text-red-700' }[s] || 'bg-gray-100 text-gray-700';
+        }
+
+        function renderAdminOrders() {
+            const list = document.getElementById('admin-orders-list');
+
+            const active = orders.filter(o => o.status !== 'Cancelled');
+            document.getElementById('stat-total-orders').textContent = orders.length;
+            document.getElementById('stat-total-revenue').textContent = `${active.reduce((s, o) => s + Number(o.total || 0), 0).toLocaleString()} EGP`;
+            document.getElementById('stat-total-items').textContent = active.reduce((s, o) => s + o.items.reduce((a, i) => a + Number(i.qty || 0), 0), 0);
+
+            const q = (document.getElementById('order-search').value || "").trim().toLowerCase();
+            const sf = document.getElementById('order-status-filter').value;
+            const shown = orders.filter(o =>
+                (!sf || o.status === sf) &&
+                (!q || [o.orderId, o.customerName, o.customerPhone, o.governorate].join(' ').toLowerCase().includes(q)));
+
+            if (orders.length === 0) {
+                list.innerHTML = `<div class="bg-white p-8 rounded-2xl border border-brandBrown/15 text-center text-sm text-brandBrownLight font-semibold">No customer orders received yet. When customers place orders on your public site, they will appear here automatically.</div>`;
+                return;
+            }
+            if (shown.length === 0) {
+                list.innerHTML = `<div class="bg-white p-8 rounded-2xl border border-brandBrown/15 text-center text-sm text-brandBrownLight font-semibold">No orders match your search.</div>`;
+                return;
+            }
+
+            list.innerHTML = shown.map(ord => `
+                <div class="bg-white p-4 sm:p-5 rounded-2xl border border-brandBrown/20 shadow-sm space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-brandBrown/10 pb-2">
+                        <div>
+                            <span class="font-extrabold text-brandBrown text-base">${esc(ord.orderId)}</span>
+                            <span class="text-xs text-brandBrownLight ml-2">${esc(ord.dateString)}</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="bg-brandBrown text-brandCream text-xs font-bold px-3 py-1 rounded-full">${esc(ord.total)} EGP (${esc(ord.paymentMethod)})</span>
+                            <select onchange="changeOrderStatus('${esc(ord.orderId)}', this.value)" class="text-xs font-bold px-2 py-1 rounded-full border border-brandBrown/20 ${statusColor(ord.status)}">
+                                ${ORDER_STATUSES.map(s => `<option value="${s}" ${s === ord.status ? 'selected' : ''}>${s}</option>`).join('')}
+                            </select>
+                            <button onclick="deleteAdminOrder('${esc(ord.orderId)}')" class="text-red-500 hover:text-red-700 p-1.5" title="Delete Order">
+                                <i class="fa-solid fa-trash text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                        <div class="space-y-1">
+                            <p class="font-extrabold text-brandBrown">Customer Details:</p>
+                            <p><strong>Name:</strong> ${esc(ord.customerName)}</p>
+                            <p><strong>Phone:</strong> ${esc(ord.customerPhone)}
+                                <a href="https://wa.me/${waNumber(ord.customerPhone)}" target="_blank" rel="noopener" class="ml-1 text-green-700 font-bold"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></p>
+                            <p><strong>Address:</strong> ${esc(ord.governorate)} - ${esc(ord.address)}</p>
+                            ${(ord.customAnswers || []).map(a => `<p><strong>${esc(a.label)}:</strong> ${esc(a.value)}</p>`).join('')}
+                        </div>
+
+                        <div class="space-y-1">
+                            <p class="font-extrabold text-brandBrown">Ordered Items:</p>
+                            <ul class="space-y-1 text-brandBrownLight">
+                                ${ord.items.map(i => `<li>• ${esc(i.name)} (×${esc(i.qty)}) — ${esc(i.price * i.qty)} EGP</li>`).join('')}
+                            </ul>
+                            <p class="pt-1 font-bold text-brandBrown">Shipping: ${esc(ord.shipping)} EGP</p>
+                            <p class="text-[11px] text-brandBrownLight">Email: ${esc(ord.emailStatus || '-')}</p>
+                        </div>
+
+                        <div class="text-center">
+                            <p class="font-extrabold text-brandBrown mb-1">Payment Screenshot:</p>
+                            ${ord.hasReceipt
+                                ? `<button onclick="viewReceipt('${esc(ord.orderId)}')" class="px-3 py-2 rounded-xl bg-brandCream border border-brandBrown/30 text-brandBrown text-xs font-bold hover:bg-brandBrown hover:text-brandCream transition"><i class="fa-solid fa-image mr-1"></i> View receipt</button>`
+                                : `<span class="text-xs text-brandBrownLight">No image</span>`}
+                        </div>
+                    </div>
+                </div>`).join('');
+        }
+
+        async function changeOrderStatus(orderId, status) {
+            try {
+                await adminCall("adminUpdateStatus", { orderId, status });
+                const o = orders.find(x => x.orderId === orderId);
+                if (o) o.status = status;
+                renderAdminOrders();
+                showToast(`${orderId} → ${status}`);
+            } catch (err) { showToast(err.message, true); loadOrders(); }
+        }
+
+        async function deleteAdminOrder(orderId) {
+            if (!armed('order-' + orderId, "Click delete again to remove this order")) return;
+            try {
+                await adminCall("adminDeleteOrder", { orderId });
+                orders = orders.filter(o => o.orderId !== orderId);
+                document.getElementById('admin-orders-count').textContent = orders.length;
+                renderAdminOrders();
+                showToast("Order removed from log");
+            } catch (err) { showToast(err.message, true); }
+        }
+
+        async function viewReceipt(orderId) {
+            const box = document.getElementById('receipt-viewer');
+            const img = document.getElementById('receipt-viewer-img');
+            const status = document.getElementById('receipt-viewer-status');
+            img.classList.add('hidden'); img.removeAttribute('src');
+            status.textContent = "Loading receipt..."; status.classList.remove('hidden');
+            box.classList.remove('hidden');
+            try {
+                const r = await adminCall("adminGetReceipt", { orderId });
+                img.src = r.dataUrl;
+                img.classList.remove('hidden');
+                status.classList.add('hidden');
+            } catch (err) { status.textContent = err.message; }
+        }
+        function closeReceiptViewer() { document.getElementById('receipt-viewer').classList.add('hidden'); }
+
+        // Export orders to Excel-compatible CSV (UTF-8 BOM)
+        function exportOrdersToExcel() {
+            if (!orders || orders.length === 0) return showToast("No orders available to export yet!", true);
+
+            const headers = ["Order ID", "Date & Time", "Status", "Customer Name", "Phone Number", "Governorate", "Detailed Address", "Extra Customer Info", "Ordered Items", "Payment Method", "Subtotal (EGP)", "Shipping Fee (EGP)", "Total Amount (EGP)"];
+            const cell = v => {
+                let s = String(v ?? "");
+                if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;      // block spreadsheet formula injection
+                return `"${s.replace(/"/g, '""')}"`;
+            };
+            const rows = orders.map(o => [
+                o.orderId, o.dateString, o.status, o.customerName, o.customerPhone, o.governorate, o.address,
+                (o.customAnswers || []).map(a => `${a.label}: ${a.value}`).join(" | "),
+                o.items.map(i => `${i.name} (x${i.qty})`).join(" | "),
+                o.paymentMethod, o.subtotal, o.shipping, o.total
+            ].map(cell).join(","));
+
+            const csv = "\uFEFF" + [headers.map(cell).join(","), ...rows].join("\n");
+            const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8;" }));
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = `FARARH_Orders_${new Date().toISOString().slice(0, 10)}.csv`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+            showToast("Excel sheet downloaded successfully!");
+        }
+
+        // -------------------- ADMIN: SAVE CONFIG --------------------
+        async function syncConfig() {
+            try {
+                const saved = await adminCall("adminSaveConfig", {
+                    config: { products, governorates, siteTexts, customFields, settings: { instaPay: settings.instaPay, vodafoneCash: settings.vodafoneCash } }
+                });
+                applyConfig(saved);          // server returns the cleaned data (uploaded images become Drive links)
+                lsSet(LS_CONFIG, saved);
+                return true;
+            } catch (err) {
+                showToast(err.message || "Error syncing changes to public store.", true);
+                loadConfig(true);            // revert local edits
+                return false;
+            }
+        }
+
+        // -------------------- ADMIN: PRODUCTS --------------------
+        function addProductSpecRow(label = "", value = "") {
+            const row = document.createElement('div');
+            row.className = "spec-row flex gap-2";
+            row.innerHTML = `
+                <input type="text" class="spec-label flex-1 px-3 py-2 rounded-lg bg-white border border-brandBrown/25 text-xs" placeholder="Label (e.g., Material)" maxlength="60" value="${esc(label)}">
+                <input type="text" class="spec-value flex-1 px-3 py-2 rounded-lg bg-white border border-brandBrown/25 text-xs" placeholder="Value (e.g., Stainless Steel)" maxlength="120" value="${esc(value)}">
+                <button type="button" class="text-red-500 hover:text-red-700 px-2" title="Remove"><i class="fa-solid fa-xmark"></i></button>`;
+            row.querySelector('button').onclick = () => row.remove();
+            document.getElementById('product-specs-container').appendChild(row);
+        }
+
+        async function handleProductImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            try {
+                tempUploadedProductImg = await compressImage(file, 700, 0.78);
+                document.getElementById('prod-img-url').value = "Local image selected ✓";
+                showToast("Product image loaded & optimized");
+            } catch (err) { showToast(err.message, true); }
+        }
+
+        async function saveProduct(event) {
+            event.preventDefault();
+            const idVal = document.getElementById('edit-product-id').value;
+            const urlInput = document.getElementById('prod-img-url').value.trim();
+
+            const specs = [];
+            document.querySelectorAll('#product-specs-container .spec-row').forEach(row => {
+                const lbl = row.querySelector('.spec-label').value.trim();
+                const val = row.querySelector('.spec-value').value.trim();
+                if (lbl && val) specs.push({ label: lbl, value: val });
+            });
+
+            let finalImage = "";
+            if (tempUploadedProductImg) finalImage = tempUploadedProductImg;
+            else if (urlInput && urlInput !== "Local image selected ✓") finalImage = urlInput;
+            else if (idVal) { const old = products.find(p => p.id == idVal); if (old) finalImage = old.image; }
+
+            const data = {
+                name: document.getElementById('prod-name').value.trim(),
+                price: Number(document.getElementById('prod-price').value),
+                category: document.getElementById('prod-category').value.trim(),
+                desc: document.getElementById('prod-desc').value.trim(),
+                specs,
+                image: finalImage,
+                inStock: document.getElementById('prod-instock').checked
+            };
+
+            const btn = event.target.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            if (idVal) {
+                const idx = products.findIndex(p => p.id == idVal);
+                if (idx !== -1) products[idx] = { id: Number(idVal), ...data };
+            } else {
+                products.unshift({ id: Date.now(), ...data });
+            }
+            const ok = await syncConfig();
+            btn.disabled = false;
+            if (ok) {
+                showToast(idVal ? "Product updated live for all visitors!" : "New product published live!");
+                resetProductForm();
+            }
+        }
+
+        function editProduct(id) {
+            const prod = products.find(p => p.id === id);
+            if (!prod) return;
+            document.getElementById('product-form-title').textContent = "Edit Product & Details";
+            document.getElementById('edit-product-id').value = prod.id;
+            document.getElementById('prod-name').value = prod.name;
+            document.getElementById('prod-price').value = prod.price;
+            document.getElementById('prod-category').value = prod.category;
+            document.getElementById('prod-desc').value = prod.desc || "";
+            document.getElementById('prod-img-url').value = prod.image || "";
+            document.getElementById('prod-instock').checked = prod.inStock !== false;
+            tempUploadedProductImg = "";
+
+            const specsContainer = document.getElementById('product-specs-container');
+            specsContainer.innerHTML = "";
+            (prod.specs || []).forEach(s => addProductSpecRow(s.label, s.value));
+
+            document.getElementById('cancel-edit-btn').classList.remove('hidden');
+            document.getElementById('admin-modal').querySelector('.overflow-y-auto').scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function resetProductForm() {
+            document.getElementById('product-form').reset();
+            document.getElementById('product-form-title').textContent = "Add New Product";
+            document.getElementById('edit-product-id').value = "";
+            document.getElementById('product-specs-container').innerHTML = "";
+            document.getElementById('prod-instock').checked = true;
+            tempUploadedProductImg = "";
+            document.getElementById('cancel-edit-btn').classList.add('hidden');
+        }
+
+        async function deleteProduct(id) {
+            if (!armed('prod-' + id, "Click Delete again to remove this product")) return;
+            products = products.filter(p => p.id !== id);
+            if (await syncConfig()) showToast("Product removed from public store");
+        }
+
+        async function toggleStock(id) {
+            const p = products.find(x => x.id === id);
+            if (!p) return;
+            p.inStock = p.inStock === false;
+            if (await syncConfig()) showToast(p.inStock ? "Marked as available" : "Marked as sold out");
+        }
+
+        function renderAdminProducts() {
+            document.getElementById('admin-products-list').innerHTML = products.map(p => `
+                <div class="bg-white p-3 rounded-2xl border border-brandBrown/15 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <img src="${esc(p.image || PLACEHOLDER_IMG)}" onerror="this.onerror=null;this.src='https://placehold.co/100x100/FAF4E8/5A2D12?text=F'" class="w-12 h-12 rounded-xl object-cover ${p.inStock === false ? 'grayscale' : ''}">
+                        <div>
+                            <h5 class="font-bold text-sm text-brandBrown">${esc(p.name)} ${p.inStock === false ? '<span class="text-[10px] bg-red-100 text-red-700 px-2 py-0.5 rounded-full">Sold out</span>' : ''}</h5>
+                            <span class="text-xs text-brandBrownLight font-semibold">${esc(p.category)} • <strong>${esc(p.price)} EGP</strong></span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 flex-wrap justify-end">
+                        <button onclick="toggleStock(${p.id})" class="px-3 py-1.5 rounded-xl bg-white border border-brandBrown/30 text-brandBrown text-xs font-bold hover:bg-brandBrown/10 transition">${p.inStock === false ? 'Mark available' : 'Mark sold out'}</button>
+                        <button onclick="editProduct(${p.id})" class="px-3 py-1.5 rounded-xl bg-brandCream border border-brandBrown/30 text-brandBrown text-xs font-bold hover:bg-brandBrown hover:text-brandCream transition">Edit</button>
+                        <button onclick="deleteProduct(${p.id})" class="px-3 py-1.5 rounded-xl bg-red-50 text-red-600 border border-red-200 text-xs font-bold hover:bg-red-600 hover:text-white transition">Delete</button>
+                    </div>
+                </div>`).join('');
+        }
+
+        // -------------------- ADMIN: TEXTS --------------------
+        function renderAdminSiteTexts() {
+            document.getElementById('text-header-title').value = siteTexts.headerTitle;
+            document.getElementById('text-header-subtitle').value = siteTexts.headerSubtitle;
+            document.getElementById('text-hero-title').value = siteTexts.heroTitle;
+            document.getElementById('text-hero-desc').value = siteTexts.heroDesc;
+            document.getElementById('text-section-title').value = siteTexts.sectionTitle;
+            document.getElementById('text-section-subtitle').value = siteTexts.sectionSubtitle;
+            document.getElementById('text-footer-tagline').value = siteTexts.footerTagline;
+        }
+
+        async function saveSiteTexts(event) {
+            event.preventDefault();
+            siteTexts = {
+                headerTitle: document.getElementById('text-header-title').value.trim(),
+                headerSubtitle: document.getElementById('text-header-subtitle').value.trim(),
+                heroTitle: document.getElementById('text-hero-title').value.trim(),
+                heroDesc: document.getElementById('text-hero-desc').value.trim(),
+                sectionTitle: document.getElementById('text-section-title').value.trim(),
+                sectionSubtitle: document.getElementById('text-section-subtitle').value.trim(),
+                footerTagline: document.getElementById('text-footer-tagline').value.trim()
+            };
+            if (await syncConfig()) showToast("Website texts updated live for all visitors!");
+        }
+
+        // -------------------- ADMIN: CHECKOUT FIELDS --------------------
+        async function addCustomCheckoutField(event) {
+            event.preventDefault();
+            const label = document.getElementById('new-field-label').value.trim();
+            customFields.push({
+                id: Date.now(), label,
+                placeholder: document.getElementById('new-field-placeholder').value.trim(),
+                required: document.getElementById('new-field-required').value === "true"
+            });
+            if (await syncConfig()) {
+                document.getElementById('new-field-label').value = "";
+                document.getElementById('new-field-placeholder').value = "";
+                showToast(`Added "${label}" to public checkout!`);
+            }
+        }
+
+        async function deleteCustomCheckoutField(id) {
+            customFields = customFields.filter(f => f.id !== id);
+            if (await syncConfig()) showToast("Checkout field removed");
+        }
+
+        function renderAdminCustomFields() {
+            const list = document.getElementById('admin-custom-fields-list');
+            if (customFields.length === 0) {
+                list.innerHTML = `<p class="text-xs text-brandBrownLight">No extra checkout fields added yet.</p>`;
+                return;
+            }
+            list.innerHTML = customFields.map(f => `
+                <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/15">
+                    <div>
+                        <span class="font-bold text-sm text-brandBrown">${esc(f.label)}</span>
+                        <span class="ml-2 text-[11px] px-2 py-0.5 rounded-full ${f.required ? 'bg-red-100 text-red-700 font-bold' : 'bg-brandBrown/10 text-brandBrownLight'}">${f.required ? 'Required' : 'Optional'}</span>
+                        ${f.placeholder ? `<p class="text-[11px] text-brandBrownLight">Hint: ${esc(f.placeholder)}</p>` : ''}
+                    </div>
+                    <button onclick="deleteCustomCheckoutField(${f.id})" class="text-red-500 hover:text-red-700 p-1.5" title="Remove"><i class="fa-solid fa-trash text-sm"></i></button>
+                </div>`).join('');
+        }
+
+        // -------------------- ADMIN: SHIPPING --------------------
+        async function addGovernorate(event) {
+            event.preventDefault();
+            const name = document.getElementById('new-gov-name').value.trim();
+            governorates.push({ id: Date.now(), name, price: Number(document.getElementById('new-gov-price').value) });
+            if (await syncConfig()) {
+                document.getElementById('new-gov-name').value = "";
+                document.getElementById('new-gov-price').value = "";
+                showToast(`Added ${name} shipping rate live!`);
+            }
+        }
+
+        async function updateGovPrice(id, newPrice) {
+            const gov = governorates.find(g => g.id === id);
+            if (!gov) return;
+            gov.price = Math.max(0, Number(newPrice) || 0);
+            if (await syncConfig()) showToast(`Updated shipping rate for ${gov.name}`);
+        }
+
+        async function deleteGov(id) {
+            governorates = governorates.filter(g => g.id !== id);
+            if (await syncConfig()) showToast("Governorate removed");
+        }
+
+        function renderAdminGovernorates() {
+            document.getElementById('admin-gov-list').innerHTML = governorates.map(g => `
+                <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-brandCream/40 border border-brandBrown/15">
+                    <span class="font-bold text-sm text-brandBrown flex-grow">${esc(g.name)}</span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs text-brandBrownLight">Fee:</span>
+                        <input type="number" value="${esc(g.price)}" min="0" onchange="updateGovPrice(${g.id}, this.value)" class="w-20 px-2.5 py-1.5 rounded-lg bg-white border border-brandBrown/30 text-sm font-bold text-center">
+                        <span class="text-xs font-bold">EGP</span>
+                        <button onclick="deleteGov(${g.id})" class="text-red-500 hover:text-red-700 p-1.5" title="Delete"><i class="fa-solid fa-trash text-sm"></i></button>
+                    </div>
+                </div>`).join('');
+        }
+
+        // -------------------- ADMIN: SETTINGS --------------------
+        async function loadAdminSettings() {
+            document.getElementById('setting-instapay').value = settings.instaPay || "";
+            document.getElementById('setting-vodafone').value = settings.vodafoneCash || "";
+            document.getElementById('setting-password').value = "";
+            try {
+                const s = await adminCall("adminGetSettings");
+                adminNotifyEmail = s.notifyEmail || "";
+                document.getElementById('setting-notify-email').value = /PUT_YOUR/.test(adminNotifyEmail) ? "" : adminNotifyEmail;
+                const link = document.getElementById('sheet-link');
+                if (s.spreadsheetUrl) { link.href = s.spreadsheetUrl; link.classList.remove('hidden'); }
+            } catch (err) { console.error(err); }
+        }
+
+        async function saveStoreSettings(event) {
+            event.preventDefault();
+            const btn = event.target.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            try {
+                const newPassword = document.getElementById('setting-password').value.trim();
+                const r = await adminCall("adminSaveSettings", {
+                    instaPay: document.getElementById('setting-instapay').value.trim(),
+                    vodafoneCash: document.getElementById('setting-vodafone').value.trim(),
+                    notifyEmail: document.getElementById('setting-notify-email').value.trim(),
+                    newPassword
+                });
+                if (newPassword) adminPwd = newPassword;
+                settings = r.settings;
+                document.getElementById('setting-password').value = "";
+                showToast(newPassword ? "Settings & new password saved!" : "Settings saved live!");
+            } catch (err) { showToast(err.message, true); }
+            btn.disabled = false;
+        }
+
+        async function sendTestEmail() {
+            try {
+                const r = await adminCall("adminTestEmail");
+                showToast(r.message);
+            } catch (err) { showToast(err.message, true); }
+        }
+    </script>
+</body>
+</html>
